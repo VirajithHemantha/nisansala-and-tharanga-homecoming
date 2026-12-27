@@ -33,7 +33,7 @@ export const wedding = {
   },
 
   /** Google Apps Script web app URL (ends in /exec). See google-apps-script/SETUP.md. */
-  scriptUrl: '',
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbwJuJDieW3HnzFKZwX0tR1NJC4nTyqn14Ev7F7rR_K1OKkBM3dNkaDK5Wrnxt8aPJn_/exec',
 };
 
 export const coupleNames = `${wedding.bride.name} & ${wedding.groom.name}`;
