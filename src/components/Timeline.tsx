@@ -1,13 +1,10 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Heart, Music, Camera, Utensils, PartyPopper } from 'lucide-react';
+import { Heart, Music, Utensils, PartyPopper } from 'lucide-react';
+import { wedding } from '../config';
 
-const events = [
-  { time: '09:00 AM', title: 'Poruwa Ceremony', icon: Music, desc: 'The traditional and sacred Poruwa ceremony at Hilton Colombo' },
-  { time: '10:00 AM', title: 'Function Starts', icon: Heart, desc: 'A warm welcome to our loved ones' },
-  { time: '12:30 PM', title: 'Buffet opening', icon: Utensils, desc: 'A grand celebratory feast' },
-  { time: '04:00 PM', title: 'Wedding send off', icon: PartyPopper, desc: 'Farewell as we begin our journey together' },
-];
+// Icons repeat in this order for the schedule entries in config.ts.
+const icons = [Music, Heart, Utensils, PartyPopper];
 
 export const Timeline: React.FC = () => {
   return (
@@ -16,7 +13,7 @@ export const Timeline: React.FC = () => {
         <span className="text-brand-beige-deep uppercase tracking-[0.4em] text-[10px] font-medium mb-4 block">
           The Day's Flow
         </span>
-        <h2 className="text-5xl font-display text-stone-800 tracking-tight">Wedding Timeline</h2>
+        <h2 className="text-5xl font-display text-stone-800 tracking-tight">Homecoming Timeline</h2>
         <div className="w-12 h-px bg-brand-beige/30 mx-auto mt-6" />
       </div>
 
@@ -25,7 +22,9 @@ export const Timeline: React.FC = () => {
         <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-brand-beige/20 to-transparent" />
 
         <div className="space-y-24">
-          {events.map((event, index) => (
+          {wedding.schedule.map((event, index) => {
+            const Icon = icons[index % icons.length];
+            return (
             <motion.div
               key={event.title}
               initial={{ opacity: 0, y: 30 }}
@@ -43,7 +42,7 @@ export const Timeline: React.FC = () => {
 
               {/* Icon Node */}
               <div className="relative z-10 w-12 h-12 rounded-full bg-white border border-brand-beige/30 flex items-center justify-center shadow-xl">
-                <event.icon className="w-5 h-5 text-brand-beige-deep" />
+                <Icon className="w-5 h-5 text-brand-beige-deep" />
               </div>
 
               {/* Content */}
@@ -52,7 +51,8 @@ export const Timeline: React.FC = () => {
                 <p className="text-stone-400 text-sm leading-relaxed">{event.desc}</p>
               </div>
             </motion.div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </div>
