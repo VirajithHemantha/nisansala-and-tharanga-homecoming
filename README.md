@@ -1,4 +1,4 @@
-# Nisansala & Tharanga - Homecoming Invitation
+# Dilini & Tharanga - Homecoming Invitation
 
 - All names, dates, venue and links: `src/config.ts`
 - Guest link generator: `/admin`

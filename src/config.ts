@@ -1,7 +1,7 @@
 /** Single source of truth for everything specific to this invitation. */
 export const wedding = {
   bride: {
-    name: 'Nisansala',
+    name: 'Dilini',
     parents: ['Mr. Sarath Hemathilaka', 'Mrs. Thushara Hemakumari'],
   },
   groom: {

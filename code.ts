@@ -1,4 +1,4 @@
-// Google Apps Script for the Nisansala & Tharanga invitation.
+// Google Apps Script for the Dilini & Tharanga invitation.
 // Paste this whole file into Extensions > Apps Script. See google-apps-script/SETUP.md.
 
 const SPREADSHEET_ID = '1Bcf7rXpcZx7DIuGVK3vZXJlwvryCEsxmBLvPHFchJDM';
